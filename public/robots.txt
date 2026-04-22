@@ -1,0 +1,12 @@
+# CARZTOTAL — robots.txt
+# https://carztotal.com
+
+User-agent: *
+Allow: /
+
+# Block non-content paths
+Disallow: /assets/
+Disallow: /*.json$
+
+# Sitemap declaration
+Sitemap: https://carztotal.com/sitemap.xml
