@@ -131,7 +131,7 @@ const Home = () => {
           </motion.h1>
           
           <motion.p variants={itemVariants} className="text-xl md:text-2xl text-gray-300 mb-12 max-w-3xl font-medium">
-            Ultimate precision. Aggressive stance. Total dominance.
+            Premium car garage and accesories shop in pune. 
           </motion.p>
           
           <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-6">
